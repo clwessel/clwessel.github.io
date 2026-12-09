@@ -3,17 +3,14 @@ title: "Curriculum Vitae"
 ---
 
 
-# Summary
+# Personal Statement
 
-- Psychology Ph.D. Graduate, specialising in auditory perception, psychophysics, and human factors.
-- My research largely focused on understanding our perception of musical sound and how this applies to the design of safety-critical auditory alarms.
-- To this end, I have employed numerous cognitive experimental methods, and a wide range of quantitative methods to derive meaning from subsequent data.
-- I am now keen to transition into user experience based research and data science.
+Inquisitive cognitive scientist with 5 years of experience conducting experiments and analysing quantitative data. Proficient in research project management, statistical methods, and communicating actionable conclusions to stakeholders. Informed design of alert sounds in safety-critical industries through my research and spearheaded improvements in auditory research practices. Eager to use and develop my skills in data analysis to improve livelihoods by contributing to a cause of public interest.
 
 # Experience
 
 +:----------------------------+:--------------------------------------------------------------------------------------------------------------+:----------------------+
-| Ph.D. Candidate Researcher  | - **Employer**: McMaster University                                                                           | *Sep 2022 - Aug 2026* |
+| Ph.D. Candidate Researcher  | - **Employer**: University of Plymouth, McMaster University                                                   | *Sep 2021 - Nov 2026* |
 |                             |     * Designed and conducted cognitive and psychophysical experiments.                                        |                       |
 |                             |     * Used a variety of statistical methods to analyse data and draw conclusions.                             |                       |
 |                             |     * Communicated research in conference presentations and in peer-reviewed articles.                        |                       |
@@ -29,6 +26,13 @@ title: "Curriculum Vitae"
 |                             |     * Worked alongside teams of teaching assistants and the course lead to ensure consistency.                |                       |
 |                             |     * Planned my marking time to ensure punctual turnover without overlooking my research.                    |                       |
 +-----------------------------+---------------------------------------------------------------------------------------------------------------+-----------------------+
+| Choir committee member      | - **Employer**: University of Plymouth Student Union                                                          | *Sep 2018 - Aug 2022* |
+|                             |     * Volunteered as Chair, musical director, and treasurer of the choir.                                     |                       |
+|                             |     * Attended regular meetings to discuss plans for concerts, rehearsals, and socials.                       |                       |
+|                             |     * Delegated roles to committee members and acted as representative for the choir (as chair).              |                       |
+|                             |     * Led rehearsals, ensuring quality of music for concerts (as musical director).                           |                       |
+|                             |     * Led discussions on the choir's budget to ensure sensible spending. (as treasurer)                       |                       |
++-----------------------------+---------------------------------------------------------------------------------------------------------------+-----------------------+
 : {.hover .borderless}
 
 # Education
@@ -37,14 +41,17 @@ title: "Curriculum Vitae"
 | **Ph.D.** in Psychology | - **Institute**: McMaster University                                                                                           | *Sep 2022 - Aug 2026* |
 |                         | - **Thesis**: Amplitude Envelope in Auditory Perception Research: Finding Perceived Equality Between Flat and Percussive Tones |                       |
 |                         | - **Supervisor**: Dr. Michael Schutz                                                                                           |                       |
+|                         | - **Result**: Passed and Graduated 19th November 2026                                                                          |                       |
 +-------------------------+--------------------------------------------------------------------------------------------------------------------------------+-----------------------+
 | **M.Sc.** in Psychology | - **Institute**: University of Plymouth                                                                                        | *Sep 2021 - Aug 2022* |
 |                         | - **Thesis**: Benchmarking the effectiveness of digital bike bells                                                             |                       |
 |                         | - **Supervisor**: Dr. Judy Edworthy                                                                                            |                       |
+|                         | - **Result**: 1:1 with distinction. Also won the award for highest academic achievement in MSc Psychology.                     |                       |
 +-------------------------+--------------------------------------------------------------------------------------------------------------------------------+-----------------------+
 | **B.Sc.** in Psychology | - **Institute**: University of Plymouth                                                                                        | *Sep 2017 - May 2021* |
 |                         | - **Thesis**: Measuring identication of auditory alarms during engagement in a working memory task                             |                       |
 |                         | - **Supervisor**: Dr. Judy Edworthy                                                                                            |                       |
+|                         | - **Result**: 1:1 with honours. Also won the award for best dissertation project in applied psychology.                        |                       |
 +-------------------------+--------------------------------------------------------------------------------------------------------------------------------+-----------------------+
 : {.hover .borderless}
 
@@ -78,8 +85,10 @@ title: "Curriculum Vitae"
 
 ::: {.list-table header-rows=0 .hover .borderless}
 
+
 - - **Wessel, C.**, & Schutz, M. (In review). Amplitude Envelope and Loudness: Finding Perceived Equality between Flat and Percussive Tones. *Auditory Perception & Cognition*.
-- - **Wessel, C.**, Agbolade, J., Elizondo Lopez, A., & Schutz, M. (In press). Investigating Amplitude Envelope’s Role in Auditory Alarm Masking. *Quarterly Journal of Experimental Psychology*.
+- - Zaksaite, T., **Wessel, C.**, Spanton, R., Jackson, M. C., & Smith, A. D. (In review). Spatial memory for faces: effects of emotional valence and categorical distinctiveness. *Journal of Experimental Psychology: Learning, Memory, and Cognition*.
+- - <a href="https://journals.sagepub.com/doi/full/10.1177/17470218261489253?casa_token=QqvnHTJvn8MAAAAA%3AfcKZXwYDMje4mnhbeOJrDFCDLxLVW4R91AUP-5w2Cu122Yfbfk9k5oBREERE__dNs_GvYKqMDJ53_A">**Wessel, C.**, Agbolade, J., Elizondo Lopez, A., & Schutz, M. (2026). Investigating Amplitude Envelope’s Role in Auditory Alarm Masking. *Quarterly Journal of Experimental Psychology, 0(0)*. https://doi.org/10.1177/17470218261489253</a>
 - - <a href="https://link.springer.com/article/10.3758/s13414-025-03186-4">**Wessel, C.**, Zhang, C., & Schutz, M. (2026). Amplitude envelope and subjective duration: Quantifying the role of decaying offsets in timing perception. *Attention, Perception, & Psychophysics, 88(1), 35*. https://doi.org/10.3758/s13414-025-03186-4</a>
 - - <a href="https://www.bjanaesthesia.org/article/S0007-0912(23)00371-9/fulltext">Burdick, K. J., Yang, S., Lopez, A. E., **Wessel, C.**, Schutz, M., & Schlesinger, J. J. (2023). Auditory roughness: A delicate balance. *British Journal of Anaesthesia, 131(4)*, 649–652. https://doi.org/10.1016/j.bja.2023.07.003</a>
 - - <a href="https://www.tandfonline.com/doi/full/10.1080/24725838.2021.2012730">Edworthy, J., Edworthy, J., Reed, D., **Wessel, C.**, & Lawrence, L. (2021). Ergonomic Auditory Alarm Signals for the Oil and Chemical Processing Industry. *IISE Transactions on Occupational Ergonomics and Human Factors, 9(2)*, 86–95. https://doi.org/10.1080/24725838.2021.2012730</a>
