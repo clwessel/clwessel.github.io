@@ -30,7 +30,7 @@ website:
         href: https://github.com/clwessel/clwessel.github.io
         text: Source code
   page-footer: 
-    left: "Last updated: October 2026" 
+    left: "Last updated: December 2026" 
     right:
       - text: Made using Quarto
         href: https://quarto.org/
