@@ -1,23 +1,23 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://clwessel.github.io/cv.html</loc>
-    <lastmod>2026-12-16T12:20:37.167Z</lastmod>
-  </url>
-  <url>
     <loc>https://clwessel.github.io/index.html</loc>
-    <lastmod>2026-12-16T12:20:37.177Z</lastmod>
+    <lastmod>2026-12-19T13:54:03.336Z</lastmod>
   </url>
   <url>
-    <loc>https://clwessel.github.io/about.html</loc>
-    <lastmod>2026-12-16T12:20:37.167Z</lastmod>
-  </url>
-  <url>
-    <loc>https://clwessel.github.io/puzzle.html</loc>
-    <lastmod>2026-12-16T12:20:37.178Z</lastmod>
+    <loc>https://clwessel.github.io/cv.html</loc>
+    <lastmod>2026-12-19T13:54:03.326Z</lastmod>
   </url>
   <url>
     <loc>https://clwessel.github.io/blog.html</loc>
-    <lastmod>2026-12-16T12:20:37.167Z</lastmod>
+    <lastmod>2026-12-19T13:54:03.326Z</lastmod>
+  </url>
+  <url>
+    <loc>https://clwessel.github.io/about.html</loc>
+    <lastmod>2026-12-19T13:54:03.326Z</lastmod>
+  </url>
+  <url>
+    <loc>https://clwessel.github.io/puzzle.html</loc>
+    <lastmod>2026-12-19T13:54:03.336Z</lastmod>
   </url>
 </urlset>
