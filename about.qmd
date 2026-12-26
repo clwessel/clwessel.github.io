@@ -52,4 +52,4 @@ Check in each week for a new song of the week, as selected by me! This is mostly
 
 \
 
-{{< video https://www.youtube.com/watch?v=lrc_hE3YMQE&list=RDlrc_hE3YMQE&start_radio=1 >}}
+{{< video https://www.youtube.com/watch?v=mXrpp4oQTXU&list=RDmXrpp4oQTXU&start_radio=1 >}}
